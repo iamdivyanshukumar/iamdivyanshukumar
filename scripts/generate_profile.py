@@ -199,7 +199,6 @@ def svg_header(updated_str: str) -> str:
 
   <!-- Subtitle -->
   <text x="20" y="94" class="mono" font-size="11.5" fill="{MUTED}">AI/ML Engineer  ·  <tspan fill="#ffa657">LLMs, RAG &amp; Agentic AI</tspan>  ·  <tspan fill="{TEXT}">Python &amp; C++</tspan></text>
-  <text x="780" y="94" text-anchor="end" class="mono" font-size="10.5" fill="{DIM}">GHAZIABAD, IN</text>
 </svg>
 """
 
@@ -253,11 +252,11 @@ def svg_profile_card(metrics: dict, portrait: dict) -> str:
 
     # Right panel rows
     info_rows = [
-        ("edu", "B.Tech CSE '27 · KIET Group of Institutions", TEXT),
-        ("base", "Ghaziabad, India", TEXT),
-        ("focus", "LLMs · RAG · Agentic AI · Deep Learning", TEXT),
+        ("focus", "LLM Systems · RAG · Agentic AI · Deep Learning", TEXT),
         ("stack", "Python · C++ · PyTorch · FastAPI · LangGraph", TEXT),
-        ("cloud", "AWS Bedrock · Transcribe · Docker · Redis", TEXT),
+        ("infra", "AWS Bedrock · Transcribe · SQS · Redis · Docker", TEXT),
+        ("arch", "Async AI Pipelines · Tool-Calling Agents · Eval", TEXT),
+        ("edu", "B.Tech CSE '27 · KIET Group of Institutions", TEXT),
         ("awards", "1st Runner-up · INNOVICON 3.0 (BVCOE Delhi)", TEXT),
         ("", "1st Place · INNOTECH 2024 (Dept. Level)", MUTED),
     ]
