@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="40" viewBox="0 0 800 40" role="img" aria-label="Footer">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="800" height="40" fill="#060606"/>
+  <rect x="0.5" y="0.5" width="799" height="39" fill="#0d0d0d" stroke="#252525" stroke-width="1"/>
+  <text x="16" y="24" class="mono" font-size="10.5" fill="#c5ff4a">EOF</text>
+  <text x="44" y="24" class="mono" font-size="10.5" fill="#4a4a4a">//</text>
+  <text x="64" y="24" class="mono" font-size="10.5" fill="#7a7a7a">github.com/iamdivyanshukumar  ·  obsidian #060606  ·  lime #c5ff4a  ·  amber #ffa657</text>
+  <text x="784" y="24" text-anchor="end" class="mono" font-size="10" fill="#4a4a4a">EXIT 0</text>
+</svg>
