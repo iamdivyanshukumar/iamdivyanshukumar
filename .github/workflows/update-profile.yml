@@ -30,10 +30,10 @@ jobs:
 
       - name: Commit updated SVGs if changed
         run: |
-          if [ -n "$(git status --porcelain assets/)" ]; then
+          if [ -n "$(git status --porcelain assets/ README.md)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/
+            git add assets/ README.md
             git commit -m "chore(profile): refresh live GitHub SVG metrics"
             git push
           else

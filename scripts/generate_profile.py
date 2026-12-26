@@ -15,6 +15,8 @@ import datetime as dt
 import html
 import json
 import os
+import re
+import time
 import sys
 import urllib.request
 from pathlib import Path
@@ -633,6 +635,15 @@ def main() -> int:
         + "\n",
         encoding="utf-8",
     )
+
+    # Bump cache-buster query string in README.md so GitHub renders fresh SVGs immediately
+    readme_path = ROOT / "README.md"
+    if readme_path.exists():
+        readme_txt = readme_path.read_text(encoding="utf-8")
+        bust = str(int(time.time()))
+        new_readme = re.sub(r"(\.\/assets\/[a-z-]+\.svg)(?:\?v=\d+)?", rf"?v={bust}", readme_txt)
+        if new_readme != readme_txt:
+            readme_path.write_text(new_readme, encoding="utf-8")
 
     print(
         f"Generated 5 SVGs for @{USERNAME}: "
