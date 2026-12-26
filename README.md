@@ -19,20 +19,11 @@
 <br/>
 
 ```text
-> ls ~/selected-builds
+> ls ~/featured
 
-  AI_MobilePointer               agentic AI remote control · OCR · FAISS RAG · WebSocket
-  ai-resume-scorer               RAG resume evaluation & skills alignment engine
-  YouTube-Chatbot-project        chat with any YouTube video via grounded transcript RAG
-  AI-Powered-Data-Dashboard      Flask CSV explorer with GPT natural-language insights
+  AI_MobilePointer   agentic tool-calling remote control · OCR · FAISS RAG · WebSocket
 ```
 
-<sub>
-<a href="https://github.com/iamdivyanshukumar/AI_MobilePointer">AI_MobilePointer</a> ·
-<a href="https://github.com/iamdivyanshukumar/ai-resume-scorer">ai-resume-scorer</a> ·
-<a href="https://github.com/iamdivyanshukumar/YouTube-Chatbot-project">YouTube-Chatbot-project</a> ·
-<a href="https://github.com/iamdivyanshukumar/AI-Powered-Data-Analysis-Dashboard">Data-Dashboard</a> ·
-<a href="https://github.com/iamdivyanshukumar/Car_Price_Prediction_Model">Car-Price-ML</a>
-</sub>
+<sub><a href="https://github.com/iamdivyanshukumar/AI_MobilePointer">github.com/iamdivyanshukumar/AI_MobilePointer</a></sub>
 
 </div>
