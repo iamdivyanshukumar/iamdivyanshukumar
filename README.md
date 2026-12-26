@@ -14,7 +14,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d0d0d?style=flat-square&logo=linkedin&logoColor=c5ff4a&labelColor=060606&color=252525)](https://www.linkedin.com/in/iamdivyanshukumar)
 [![Kaggle](https://img.shields.io/badge/KAGGLE-0d0d0d?style=flat-square&logo=kaggle&logoColor=ffa657&labelColor=060606&color=252525)](https://www.kaggle.com/divyanshukumar56)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d0d0d?style=flat-square&logo=vercel&logoColor=e5e5e5&labelColor=060606&color=252525)](https://divyanshu-cv.vercel.app)
 [![Email](https://img.shields.io/badge/EMAIL-0d0d0d?style=flat-square&logo=gmail&logoColor=c5ff4a&labelColor=060606&color=252525)](mailto:divyanshussa@gmail.com)
 
 <br/>
