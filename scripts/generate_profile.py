@@ -615,7 +615,6 @@ def main() -> int:
     (ASSETS / "profile-card.svg").write_text(svg_profile_card(metrics, portrait), encoding="utf-8")
     (ASSETS / "languages-stack.svg").write_text(svg_languages_stack(metrics), encoding="utf-8")
     (ASSETS / "heatmap.svg").write_text(svg_heatmap(metrics), encoding="utf-8")
-    (ASSETS / "footer.svg").write_text(svg_footer(), encoding="utf-8")
 
     (ASSETS / "metrics_cache.json").write_text(
         json.dumps(
@@ -646,7 +645,7 @@ def main() -> int:
             readme_path.write_text(new_readme, encoding="utf-8")
 
     print(
-        f"Generated 5 SVGs for @{USERNAME}: "
+        f"Generated 4 SVGs for @{USERNAME}: "
         f"{metrics['total_contributions']} contribs, "
         f"{metrics['current_streak']}d streak, "
         f"{metrics['total_repos']} repos ({metrics['public_repos']} public)"
