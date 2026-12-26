@@ -401,7 +401,7 @@
   <rect x="765.2" y="146.8" width="11.2" height="11.2" fill="#ffa657"><title>2026-12-26: 237 contributions</title></rect>
 
   <line x1="20" y1="168" x2="780" y2="168" stroke="#252525" stroke-width="1"/>
-  <text x="20" y="190" class="mono" font-size="9.5" fill="#7a7a7a">ACTIVE: <tspan fill="#e5e5e5">159/371 DAYS</tspan>  ·  PUBLIC COMMITS/PRS: <tspan fill="#e5e5e5">20</tspan>  ·  PRIVATE CONTRIBS: <tspan fill="#e5e5e5">2,984</tspan></text>
+  <text x="20" y="190" class="mono" font-size="9.5" fill="#7a7a7a">ACTIVE: <tspan fill="#e5e5e5">159/371 DAYS</tspan>  ·  REPOS: <tspan fill="#e5e5e5">16 PUB</tspan>  ·  STARS: <tspan fill="#e5e5e5">24</tspan></text>
   <text x="660" y="190" text-anchor="end" class="mono" font-size="9" fill="#4a4a4a">LESS</text>
   <rect x="668" y="181" width="10" height="10" fill="#141414" stroke="#222222" stroke-width="0.5"/>
   <rect x="682" y="181" width="10" height="10" fill="#4a2b10" stroke="#222222" stroke-width="0.5"/>

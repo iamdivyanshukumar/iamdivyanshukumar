@@ -541,7 +541,7 @@ def svg_heatmap(metrics: dict) -> str:
 {chr(10).join(cells_svg)}
 
   <line x1="20" y1="168" x2="780" y2="168" stroke="{BORDER}" stroke-width="1"/>
-  <text x="20" y="190" class="mono" font-size="9.5" fill="{MUTED}">ACTIVE: <tspan fill="{TEXT}">{metrics['active_days']}/{metrics['total_days']} DAYS</tspan>  ·  PUBLIC COMMITS/PRS: <tspan fill="{TEXT}">{metrics['public_commits'] + metrics['prs']}</tspan>  ·  PRIVATE CONTRIBS: <tspan fill="{TEXT}">{metrics['restricted']:,}</tspan></text>
+  <text x="20" y="190" class="mono" font-size="9.5" fill="{MUTED}">ACTIVE: <tspan fill="{TEXT}">{metrics['active_days']}/{metrics['total_days']} DAYS</tspan>  ·  REPOS: <tspan fill="{TEXT}">{metrics['public_repos']} PUB</tspan>  ·  STARS: <tspan fill="{TEXT}">{metrics['total_stars']}</tspan></text>
 {chr(10).join(legend)}
 </svg>
 """
