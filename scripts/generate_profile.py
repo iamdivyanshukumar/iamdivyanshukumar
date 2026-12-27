@@ -640,7 +640,7 @@ def main() -> int:
     if readme_path.exists():
         readme_txt = readme_path.read_text(encoding="utf-8")
         bust = str(int(time.time()))
-        new_readme = re.sub(r"(\.\/assets\/[a-z-]+\.svg)(?:\?v=\d+)?", rf"?v={bust}", readme_txt)
+        new_readme = re.sub(r"(\./assets/[a-z-]+\.svg)(?:\?v=\d+)?", lambda m: f"{m.group(1)}?v={bust}", readme_txt)
         if new_readme != readme_txt:
             readme_path.write_text(new_readme, encoding="utf-8")
 
