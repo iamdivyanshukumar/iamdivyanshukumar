@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/header.svg?v=1798524424" alt="Divyanshu Kumar" width="800" />
+<img src="./assets/header.svg?v=1798607543" alt="Divyanshu Kumar" width="800" />
 <br/>
-<img src="./assets/profile-card.svg?v=1798524424" alt="ASCII Portrait and Terminal Info" width="800" />
+<img src="./assets/profile-card.svg?v=1798607543" alt="ASCII Portrait and Terminal Info" width="800" />
 <br/>
-<img src="./assets/languages-stack.svg?v=1798524424" alt="Languages and Core Tech" width="800" />
+<img src="./assets/languages-stack.svg?v=1798607543" alt="Languages and Core Tech" width="800" />
 <br/>
-<img src="./assets/heatmap.svg?v=1798524424" alt="GitHub Contribution Heatmap" width="800" />
+<img src="./assets/heatmap.svg?v=1798607543" alt="GitHub Contribution Heatmap" width="800" />
 
 <br/>
 

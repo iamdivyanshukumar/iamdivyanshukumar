@@ -8,10 +8,10 @@
   <rect x="0.5" y="0.5" width="799" height="213" fill="#0d0d0d" stroke="#252525" stroke-width="1"/>
   <line x1="0" y1="24" x2="800" y2="24" stroke="#252525" stroke-width="1"/>
   <text x="12" y="16" class="mono" font-size="10" fill="#7a7a7a">[HEATMAP // CONTRIBUTIONS]</text>
-  <text x="788" y="16" text-anchor="end" class="mono" font-size="9.5" fill="#4a4a4a">2025-12-28 → 2026-12-29</text>
+  <text x="788" y="16" text-anchor="end" class="mono" font-size="9.5" fill="#4a4a4a">2025-12-28 → 2026-12-30</text>
 
-  <text x="20" y="42" class="mono" font-size="11" fill="#e5e5e5"><tspan fill="#ffa657" font-weight="700">3,432</tspan> contributions in the last year</text>
-  <text x="780" y="42" text-anchor="end" class="mono" font-size="10" fill="#7a7a7a">LONGEST STREAK <tspan fill="#c5ff4a" font-weight="700">33D</tspan>  ·  CURRENT <tspan fill="#c5ff4a" font-weight="700">33D</tspan>  ·  PEAK <tspan fill="#ffa657" font-weight="700">361/DAY</tspan></text>
+  <text x="20" y="42" class="mono" font-size="11" fill="#e5e5e5"><tspan fill="#ffa657" font-weight="700">3,472</tspan> contributions in the last year</text>
+  <text x="780" y="42" text-anchor="end" class="mono" font-size="10" fill="#7a7a7a">LONGEST STREAK <tspan fill="#c5ff4a" font-weight="700">34D</tspan>  ·  CURRENT <tspan fill="#c5ff4a" font-weight="700">34D</tspan>  ·  PEAK <tspan fill="#ffa657" font-weight="700">361/DAY</tspan></text>
 
   <text x="61.4" y="55" class="mono" font-size="9.5" fill="#7a7a7a">JAN</text>
   <text x="116.6" y="55" class="mono" font-size="9.5" fill="#7a7a7a">FEB</text>
@@ -393,11 +393,12 @@
   <rect x="751.4" y="133.0" width="11.2" height="11.2" fill="#ffa657"><title>2026-12-25: 89 contributions</title></rect>
   <rect x="751.4" y="146.8" width="11.2" height="11.2" fill="#ffa657"><title>2026-12-26: 361 contributions</title></rect>
   <rect x="765.2" y="64.0" width="11.2" height="11.2" fill="#ffa657"><title>2026-12-27: 193 contributions</title></rect>
-  <rect x="765.2" y="77.8" width="11.2" height="11.2" fill="#ffa657"><title>2026-12-28: 116 contributions</title></rect>
-  <rect x="765.2" y="91.6" width="11.2" height="11.2" fill="#141414" stroke="#222222" stroke-width="0.5"><title>2026-12-29: 0 contributions</title></rect>
+  <rect x="765.2" y="77.8" width="11.2" height="11.2" fill="#ffa657"><title>2026-12-28: 147 contributions</title></rect>
+  <rect x="765.2" y="91.6" width="11.2" height="11.2" fill="#cc782d"><title>2026-12-29: 9 contributions</title></rect>
+  <rect x="765.2" y="105.4" width="11.2" height="11.2" fill="#141414" stroke="#222222" stroke-width="0.5"><title>2026-12-30: 0 contributions</title></rect>
 
   <line x1="20" y1="168" x2="780" y2="168" stroke="#252525" stroke-width="1"/>
-  <text x="20" y="190" class="mono" font-size="9.5" fill="#7a7a7a">ACTIVE: <tspan fill="#e5e5e5">158/367 DAYS</tspan>  ·  REPOS: <tspan fill="#e5e5e5">17 PUB</tspan>  ·  STARS: <tspan fill="#e5e5e5">21</tspan></text>
+  <text x="20" y="190" class="mono" font-size="9.5" fill="#7a7a7a">ACTIVE: <tspan fill="#e5e5e5">159/368 DAYS</tspan>  ·  REPOS: <tspan fill="#e5e5e5">17 PUB</tspan>  ·  STARS: <tspan fill="#e5e5e5">21</tspan></text>
   <text x="660" y="190" text-anchor="end" class="mono" font-size="9" fill="#4a4a4a">LESS</text>
   <rect x="668" y="181" width="10" height="10" fill="#141414" stroke="#222222" stroke-width="0.5"/>
   <rect x="682" y="181" width="10" height="10" fill="#4a2b10" stroke="#222222" stroke-width="0.5"/>
