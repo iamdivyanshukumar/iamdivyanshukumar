@@ -69,7 +69,7 @@
   <line x1="328" y1="234" x2="780" y2="234" stroke="#252525" stroke-width="1"/>
 
   <text x="328" y="258" class="mono" font-size="9.5" fill="#7a7a7a">CONTRIB (12M)</text>
-  <text x="328" y="282" class="mono" font-size="19" font-weight="700" fill="#ffa657">3,473</text>
+  <text x="328" y="282" class="mono" font-size="19" font-weight="700" fill="#ffa657">3,475</text>
 
   <line x1="450" y1="244" x2="450" y2="288" stroke="#252525" stroke-width="1"/>
   <text x="466" y="258" class="mono" font-size="9.5" fill="#7a7a7a">STREAK</text>
